@@ -1,7 +1,7 @@
 ```
 Author: ianwong1999
 Branch: homework5
-Commit: 2269896f929633e31c81142b4d467dca7e95c0dd
+Commit: 6e946a70701f815c47297882ab3e4735fd3dfa7d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -45,7 +45,7 @@ Note: Google Test filter = DrawerValidationTest.SetFromImage
 /tmp/homework_checker/pixelator_27bf2274c98672c35010775fb1249d61/validation_tests/drawer_test.cpp:27: Failure
 Expected equality of these values:
   drawer.ToString()
-    Which is: "\0\0\x1\0\x1\x1"
+    Which is: "\x1B[39m\x1B[40m  \x1B[39m\x1B[49m"
   std::string{"\x1B[39m\x1B[40m \x1B[39m\x1B[49m"}
     Which is: "\x1B[39m\x1B[40m \x1B[39m\x1B[49m"
 
